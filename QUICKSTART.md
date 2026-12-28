@@ -195,8 +195,8 @@ kubectl get svc -n monitoring
 
 ### Get Help
 
-- 📖 Read the full [User Guide](docs/user-guide.md)
-- 🏗️ Check the [Architecture](docs/architecture.md)
+- 📖 Read the full [Documentation](docs/index.md)
+- 🏗️ Check the [Architecture](docs/architecture/overview.md)
 - 🧪 Explore [Chaos Experiments](examples/chaos-experiments.md)
 - 📝 Review the [README](README.md)
 

@@ -784,7 +784,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - **Documentation**: Check the [docs/](docs/) directory
 - **Issues**: Report bugs and feature requests via [GitHub Issues](https://github.com/justrunme/self-healing-infrastructure-chaos-engineering/issues)
-- **Discussions**: Join the conversation in [GitHub Discussions](https://github.com/justrunme/self-healing-infrastructure-chaos-engineering/discussions)
 
 ---
 
