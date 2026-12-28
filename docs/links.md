@@ -12,7 +12,7 @@
 - **[Prometheus Documentation](https://prometheus.io/docs/)** - Official Prometheus documentation
 - **[PromQL Query Language](https://prometheus.io/docs/prometheus/latest/querying/)** - Query language reference
 - **[Prometheus Best Practices](https://prometheus.io/docs/practices/)** - Best practices guide
-- **[Prometheus Alerting](https://prometheus.io/docs/alerting/latest/)** - Alerting rules and configuration
+- **[Prometheus Alerting](https://prometheus.io/docs/alerting/latest/overview/)** - Alerting rules and configuration
 
 ### Grafana
 - **[Grafana Documentation](https://grafana.com/docs/)** - Official Grafana documentation
@@ -23,7 +23,7 @@
 ### Terraform
 - **[Terraform Documentation](https://www.terraform.io/docs)** - Official Terraform documentation
 - **[Terraform Providers](https://registry.terraform.io/)** - Provider registry and documentation
-- **[Terraform Best Practices](https://www.terraform.io/docs/cloud/guides/recommended-practices/)** - Best practices guide
+- **[Terraform Best Practices](https://developer.hashicorp.com/terraform/cloud-docs/recommended-practices)** - Best practices guide
 - **[Terraform Modules](https://registry.terraform.io/browse/modules)** - Community modules
 
 ## Chaos Engineering
@@ -31,20 +31,19 @@
 ### Chaos Mesh
 - **[Chaos Mesh Documentation](https://chaos-mesh.org/docs/)** - Official Chaos Mesh documentation
 - **[Chaos Mesh GitHub](https://github.com/chaos-mesh/chaos-mesh)** - Source code and issues
-- **[Chaos Mesh Examples](https://chaos-mesh.org/docs/user_guides/run_chaos_experiment/)** - Example experiments
-- **[Chaos Mesh Dashboard](https://chaos-mesh.org/docs/user_guides/dashboard/)** - Dashboard usage
+- **[Chaos Mesh Examples](https://chaos-mesh.org/docs/simulate-pod-chaos-on-kubernetes/)** - Example experiments
+- **[Chaos Mesh Dashboard](https://chaos-mesh.org/docs/access-dashboard/)** - Dashboard usage
 
 ### Litmus Chaos
 - **[Litmus Documentation](https://docs.litmuschaos.io/)** - Official Litmus documentation
 - **[Litmus GitHub](https://github.com/litmuschaos/litmus)** - Source code and issues
 - **[Litmus Hub](https://hub.litmuschaos.io/)** - Experiment hub
-- **[Litmus Tutorials](https://docs.litmuschaos.io/docs/getstarted/)** - Getting started tutorials
+- **[Litmus Tutorials](https://docs.litmuschaos.io/docs/getting-started/installation)** - Getting started tutorials
 
 ### Chaos Engineering Resources
 - **[Principles of Chaos Engineering](https://principlesofchaos.org/)** - Core principles
 - **[Chaos Engineering Book](https://www.oreilly.com/library/view/chaos-engineering/9781491988459/)** - O'Reilly book
-- **[Chaos Engineering Conference](https://www.gremlin.com/community/chaos-engineering-conference)** - Conference resources
-- **[Chaos Engineering Slack](https://slack.chaosengineering.io/)** - Community Slack
+- **[Chaos Engineering Conference](https://www.gremlin.com/community)** - Conference resources
 
 ## Self-Healing and Resilience
 
@@ -105,9 +104,7 @@
 ## Learning Resources
 
 ### Online Courses
-- **[Kubernetes Fundamentals](https://www.coursera.org/specializations/kubernetes)** - Coursera course
 - **[Prometheus Monitoring](https://www.udemy.com/course/prometheus-monitoring/)** - Udemy course
-- **[Chaos Engineering](https://www.oreilly.com/live-training/courses/chaos-engineering/0636920051612/)** - O'Reilly course
 - **[DevOps Bootcamp](https://www.udemy.com/course/learn-devops-infrastructure-automation-with-terraform/)** - DevOps course
 
 ### Books
@@ -133,13 +130,12 @@
 ### Slack Channels
 - **[Kubernetes Slack](https://slack.k8s.io/)** - Official Kubernetes Slack
 - **[Prometheus Slack](https://prometheus.io/community/)** - Prometheus community
-- **[Grafana Slack](https://grafana.com/slack/)** - Grafana community
-- **[Chaos Engineering Slack](https://slack.chaosengineering.io/)** - Chaos engineering community
+- **[Grafana Community](https://grafana.com/community/)** - Grafana community
 
 ### Conferences
 - **[KubeCon](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/)** - Kubernetes conference
 - **[PromCon](https://promcon.io/)** - Prometheus conference
-- **[Chaos Engineering Conference](https://www.gremlin.com/community/chaos-engineering-conference)** - Chaos engineering conference
+- **[Chaos Engineering Conference](https://www.gremlin.com/community)** - Chaos engineering conference
 - **[DevOps Days](https://devopsdays.org/)** - DevOps conference
 
 ## Tools and Utilities
@@ -184,8 +180,8 @@
 
 ### Example Projects
 - **[Kubernetes Examples](https://github.com/kubernetes/examples)** - Kubernetes examples
-- **[Prometheus Examples](https://github.com/prometheus/prometheus/tree/main/examples)** - Prometheus examples
-- **[Terraform Examples](https://github.com/hashicorp/terraform-examples)** - Terraform examples
+- **[Prometheus Examples](https://github.com/prometheus/prometheus/tree/main/documentation/examples)** - Prometheus examples
+- **[Terraform Tutorials](https://developer.hashicorp.com/terraform/tutorials)** - Terraform examples
 - **[Helm Charts](https://github.com/helm/charts)** - Helm charts
 
 ## Documentation Standards
@@ -206,7 +202,6 @@
 
 ### How to Contribute
 - **[GitHub Issues](https://github.com/justrunme/self-healing-infrastructure-chaos-engineering/issues)** - Report issues
-- **[GitHub Discussions](https://github.com/justrunme/self-healing-infrastructure-chaos-engineering/discussions)** - Ask questions
 - **[Pull Requests](https://github.com/justrunme/self-healing-infrastructure-chaos-engineering/pulls)** - Submit contributions
 
 ### Development Setup
@@ -219,13 +214,9 @@
 
 ### Getting Help
 - **[GitHub Issues](https://github.com/justrunme/self-healing-infrastructure-chaos-engineering/issues)** - Report issues
-- **[GitHub Discussions](https://github.com/justrunme/self-healing-infrastructure-chaos-engineering/discussions)** - Ask questions
-- **[Email Support](mailto:support@self-healing-infrastructure.com)** - Email support
-- **[Slack Channel](https://slack.self-healing-infrastructure.com)** - Community Slack
 
 ### Contact Information
 - **Project Maintainer**: [justrunme](https://github.com/justrunme)
-- **Email**: [justrunme@example.com](mailto:justrunme@example.com)
 - **LinkedIn**: [justrunme](https://linkedin.com/in/justrunme)
 - **Twitter**: [@justrunme](https://twitter.com/justrunme)
 
